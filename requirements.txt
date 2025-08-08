@@ -1,0 +1,16 @@
+langchain
+langchain-openai
+langchain-community
+langchain-chroma
+langchain-google-genai
+chromadb
+ollama
+libsql
+openai
+python-dotenv
+pydantic
+python-escpos==3.0a9
+google-auth
+google-auth-oauthlib
+google-auth-httplib2
+google-api-python-client
